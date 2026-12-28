@@ -3,11 +3,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=parilsanghvi&label=Profile%20views&color=0e75b6&style=flat" alt="parilsanghvi" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=parilsanghvi" alt="parilsanghvi" /></a> </p>
-
-- 🔭 I’m currently working as a **Senior Cloud & DevOps Engineer** at **Fintech Global Center**
+- 🔭 I’m currently working as a **Senior Cloud & DevOps Engineer**
 - 🛠️ I’m building **[svapna](https://github.com/parilsanghvi/svapna)**, a local AI coding harness in Rust and Tauri
-- 💡 I specialize in **Cloud Migrations**, **Infrastructure as Code (Terraform/Terragrunt)**, and **Cost Optimization**
+- 💡 I work on **Infrastructure as Code (Terraform/Terragrunt)**, **CI/CD**, **Reliability**, **Security** and **Cloud Migrations** for several clients at once
 - 💬 Ask me about **Azure, AWS, Docker, & CI/CD Pipelines**
 - 🌐 Visit my website: **[parilsanghvi.in](https://parilsanghvi.in)**
 - 📫 How to reach me: **parilsanghvi@gmail.com**
@@ -24,7 +22,7 @@
 <h3 align="left">Cloud & DevOps Tools:</h3>
 <p align="left"> 
     <a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="azure" width="40" height="40"/> </a> 
-    <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> 
+    <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="aws" width="40" height="40"/> </a> 
     <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="gcp" width="40" height="40"/> </a> 
     <a href="https://www.terraform.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="40" height="40"/> </a> 
     <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/> </a> 
